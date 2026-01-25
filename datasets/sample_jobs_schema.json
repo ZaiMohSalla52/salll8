@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sample Job Listing",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "company",
+    "location",
+    "employment_type",
+    "description",
+    "requirements",
+    "source_url",
+    "source_type",
+    "posted_at",
+    "scraped_at",
+    "verification_status",
+    "tags",
+    "category"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable unique identifier for the listing."
+    },
+    "title": {
+      "type": "string",
+      "description": "Job title as published."
+    },
+    "company": {
+      "type": "string",
+      "description": "Employer or hiring organization name."
+    },
+    "location": {
+      "type": "string",
+      "description": "City, state, or region as stated in the posting."
+    },
+    "employment_type": {
+      "type": "string",
+      "description": "Employment category (e.g., full-time, contract, internship)."
+    },
+    "salary_range": {
+      "type": "string",
+      "description": "Optional salary range text if published."
+    },
+    "description": {
+      "type": "string",
+      "description": "Role summary and responsibilities."
+    },
+    "requirements": {
+      "type": "string",
+      "description": "Key qualifications and prerequisites."
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "URL where the listing was found."
+    },
+    "source_type": {
+      "type": "string",
+      "description": "Source category (official portal, company site, job board)."
+    },
+    "posted_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Publication timestamp from the source."
+    },
+    "scraped_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Timestamp when the record was captured."
+    },
+    "verification_status": {
+      "type": "string",
+      "description": "Verification state (unverified, source-verified, cross-verified)."
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Freeform labels for search and grouping."
+    },
+    "category": {
+      "type": "string",
+      "description": "Sector or functional category."
+    }
+  }
+}
